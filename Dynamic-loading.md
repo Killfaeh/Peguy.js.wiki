@@ -4,7 +4,8 @@ The loading system offers the option of loading all the static resources of the 
 
 The following code can be inserted anywhere in the project.
 
-`	// Ajout des fichiers statiques supplémentaires
+`
+	// Ajout des fichiers statiques supplémentaires
 	Loader.addSVG('/chemin/image.svg', 'maNouvelleImageSVG');
 	Loader.addStyle('/chemin/feuilleDeStyle.css', 'maNouvelleFeuilleDeStyle');
 	Loader.addScript('/chemin/script.js', 'monNouveauScript');
@@ -20,4 +21,5 @@ The following code can be inserted anywhere in the project.
 	};
 	
 	// Déclenchement du chargement des nouvelles ressources
-	Loader.load();`
+	Loader.load();
+`
