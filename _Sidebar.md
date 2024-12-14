@@ -2,4 +2,5 @@
 
 ### Quick start
 
-[Create an application with Péguy.js](https://github.com/Killfaeh/Peguy.js/wiki/Create-an-application-with-P%C3%A9guy.js)
+[Create an application with Péguy.js](https://github.com/Killfaeh/Peguy.js/wiki/Create-an-application-with-P%C3%A9guy.js)</br>
+[Dynamic loading](https://github.com/Killfaeh/Peguy.js/wiki/Dynamic-loading)</br>
