@@ -27,7 +27,7 @@ function MyComponent()
 	// Extends //
 	/////////////
 
-	// We establish the inheritance relationship between component (the parent) and the customized component this (child).
+	// We create the inheritance relationship between component (the parent) and the customized component this (child).
 	var $this = utils.extend(component, this);
 	return $this;
 }
@@ -36,3 +36,22 @@ function MyComponent()
 if (Loader !== undefined && Loader !== null)
 	Loader.hasLoaded("myComponent");
 ```
+
+The **html** variable contains the component's HTML code. It is passed as a parameter when the **component** object is created. The component converts the HTML code into usable DOM.</br>
+
+The line var **$this = utils.extend(component, this);** create the inheritance link between the **component** object and the custom component. All inheritance links are declared in this way in Péguy.js. The first parameter is the parent object of the inheritance relationship, the second parameter is the child object, which will always be **this**.
+To ensure that the inherited object is returned, don't forget the instruction **return $this;**.</br>
+
+To avoid bad surprises with the **this** keyword, whose meaning changes depending on the block where it's used, and to always be able to call the custom object within your own code, it's always the **$this** variable that should be called in methods.</br>
+
+The Javascript file must end with these 2 lines.
+
+```javascript
+if (Loader !== undefined && Loader !== null)
+	Loader.hasLoaded("myComponent");
+```
+
+These 2 lines signal to the loading module that the Javascript file has finished loading and trigger the **onLoad** event.</br>
+The name passed as a parameter must be unique in the list of static resources, otherwise the resource will not load. The first resource loaded with this name will be retained.
+
+## The _id_ attribute in HTML code
