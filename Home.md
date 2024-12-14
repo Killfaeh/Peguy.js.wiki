@@ -5,3 +5,5 @@
 [Dynamic loading](https://github.com/Killfaeh/Peguy.js/wiki/Dynamic-loading)
 
 [Create customized components](https://github.com/Killfaeh/Peguy.js/wiki/Create-customized-components)
+
+[Structure a project](https://github.com/Killfaeh/Peguy.js/wiki/Structure-a-project)
