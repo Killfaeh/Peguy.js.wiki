@@ -4,7 +4,7 @@ The loading system offers the option of loading all the static resources of the 
 
 The following code can be inserted anywhere in the project.
 
-```bash
+```javascript
 	// Ajout des fichiers statiques supplémentaires
 	Loader.addSVG('/chemin/image.svg', 'maNouvelleImageSVG');
 	Loader.addStyle('/chemin/feuilleDeStyle.css', 'maNouvelleFeuilleDeStyle');
