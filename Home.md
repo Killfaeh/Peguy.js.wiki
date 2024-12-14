@@ -7,3 +7,10 @@
 [Create customized components](https://github.com/Killfaeh/Peguy.js/wiki/Create-customized-components)
 
 [Structure a project](https://github.com/Killfaeh/Peguy.js/wiki/Structure-a-project)
+
+**The rest of the documentation is currently being written.**
+
+* Global events
+* Ready-to-use components
+* Canvas 2D
+* Canvas 3D
