@@ -1,6 +1,6 @@
 # Minimal framework initialization code
 
-`
+
 <!DOCTYPE html>
 	<html>
 		<head>
@@ -85,4 +85,3 @@
 			
 		</body>
 	</html>
-`
