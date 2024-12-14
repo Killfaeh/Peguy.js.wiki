@@ -6,16 +6,16 @@
 		<head>
 			<meta charset="utf-8" />
 			
-			<!-- Désactiver les comportements natifs indésirables des mobiles -->
+			<!-- Disable annoying native mobile behaviors -->
 			<meta name="viewport" content="width=device-width, initial-scale=1" />
 			<meta name="viewport" content="width=device-width, minimum-scale=1" />
 			<meta name="viewport" content="width=device-width, maximum-scale=1" />
 			<meta name="apple-mobile-web-app-capable" content="yes" />
 			<meta name=“viewport” content=”initial-scale=1, viewport-fit=cover”>
 			
-			<title>Ma super application</title>
+			<title>My great application</title>
 			
-			<!-- Style de la page HTML affichée pendant le chargement du framework et autres contenus, à adapter selon les besoins -->
+			<!-- Style of the HTML page displayed during the framework loading, can be adapted as required. -->
 			<style>
 				
 				#main, #screen
@@ -39,43 +39,52 @@
 			
 		</head>
 		
-		<!-- Racine du DOM, la présence de l'id "main" est obligatoire -->
+		<!-- DOM root, “main” id required. -->
 		<body id="main">
 	
-			<!-- Zone d'écran principal de l'application, la présence de l'id "screen" est obligatoire -->
+			<!-- Main screen area, the “screen” id is required. -->
 			<div id="screen">
-				<!-- Ici, vous écrivez le HTML que vous voulez -->
-				<p>Chargement en cours...</p>
+				<!-- Here you write the HTML you want for the loading screen. -->
+				<p>Loading...</p>
 			</div>
 			
-			<!-- Chargement du Loader qui permet d'initialiser le framework ensuite -->
-			<script src='../JanusJS/Loader.js?token=0' ></script>
+			<!-- Load the Loader that initializes the framework. -->
+			<script src='path/to/PeguyJS/Loader.js?token=0' ></script>
 			
 			<script type="text/javascript" >
+
+				// You can declare some functions and global variables here.
+				// ...
 	
-				// Instanciation du Loader
-				// La variable doit obligatoirement s'appeler "Loader".
-				var Loader = new Loader('../', 'Default');
+				// Loader instantiation
+				// The variable must be called “Loader”.
+				// The first parameter specifies the position of the styles folder. 
+				// The second parameter specifies the style to be loaded.
+				var Loader = new Loader('path/to/', 'Default');
+
+				// Loading optional library modules.
+				Loader.addModules(['kanban', 'contentEditable', 'math', 'charts', 'nodes', 'canvas2D']); // All available modules
 				
-				// Ici on déclare les ressources statiques supplémentaires à faire charger par le Loader
-				// Exemples : 
-				Loader.addSVG('/chemin/image.svg', 'monImageSVG');
-				Loader.addStyle('/chemin/feuilleDeStyle.css', 'maFeuilleDeStyle');
-				Loader.addScript('/chemin/script.js', 'monScript');
-				Loader.addComponent('/chemin/feuilleDeStyleDuComposent.css', '/chemin/scriptDuComposent.js', 'monComposent');
+				// Here we declare the additional static resources to be loaded by the Loader.
+				// Examples : 
+				Loader.addSVG('/path/image.svg', 'mySVGimage');
+				Loader.addStyle('/path/styleSheet.css', 'myStyleSheet');
+				Loader.addScript('/path/script.js', 'myScript');
+				Loader.addComponent('/path/componentStyleSheet.css', '/path/componentScript.js', 'myComponent');
 				
-				// Redéfinir la fonction this.onload
-				// Elle sera déclenchée lorsque le framework ainsi que les ressources supplémentaires déclarée juste au dessus seront chargés.
+				// Redefining the this.onload function
+				// It will be triggered when the framework and the additional resources declared above are loaded.
 				Loader.onload = function()
 				{ 
-					console.log("Hello ! J'ai fini de charger JanusJS ! ");
-					document.getElementById('screen').innerHTML = "<p>Hello ! J'ai fini de charger JanusJS ! </p>";
+					console.log("Hello! I have finished to load Péguy.js! ");
+					document.getElementById('screen').innerHTML = "<p>Hello! I have finished to load Péguy.js! </p>";
 					
-					// Code de l'application
-					// Généralement il s'agit d'un simple point d'entrée
+					// Application code
+					// Usually a simple entry point
+					// ...
 				}; 
 				
-				// On ne lance le chargement du framework que lorsque la page HTML qui héberge l'application a fini de charger
+				// The framework is loaded when the HTML page hosting the application has finished loading.
 				window.onload = function()
 				{
 					Loader.load();
