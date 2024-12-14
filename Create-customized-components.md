@@ -55,3 +55,18 @@ These 2 lines signal to the loading module that the Javascript file has finished
 The name passed as a parameter must be unique in the list of static resources, otherwise the resource will not load. The first resource loaded with this name will be retained.
 
 ## The _id_ attribute in HTML code
+
+The **id** attribute of HTML tags (and more generally XML tags) must have a unique value throughout the DOM of the web page in order to work.</br>
+The **id** attribute can be used in the HTML code of a component, but a component can be called up and displayed several times, which would duplicate the same id value as many times. It would then no longer be unique.</br>
+
+To fix this issue, the id values you enter in the component's HTML code are not the definitive values that will be present in the DOM.</br>
+Each **Component** instance has a unique number, and this number is concatenated with the id value you have entered in the final DOM. This ensures the uniqueness of the id within the global DOM.</br>
+For example, if you enter an id whose value is _title_ and the component has the number _44_ (calculated automatically), the node id in the final DOM will be _title44_.</br>
+
+**Please note! To work correctly, the id value you enter must still be unique inside the component's HTML code.**</br>
+
+There are 2 consequences to that:
+* The first is that ids cannot be used in style sheets. Nodes must only be referenced with classes.</br>If you have a node with _title_ as value id and you want to apply a specific style to it, you must also add a class with _title_ as value to it and use this class in the style sheet.
+* Secondly, it is not possible to use the instruction **document.getElementById('title');** to get the node. The **Component** object has a method that replaces it.</br>In the example of the node with the _title_ id, you have to write **component.getById('title');** to get it.
+
+## Add events
