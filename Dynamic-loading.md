@@ -5,21 +5,73 @@ The loading system offers the option of loading all the static resources of the 
 The following code can be inserted anywhere in the project.
 
 ```javascript
-	// Ajout des fichiers statiques supplémentaires
-	Loader.addSVG('/chemin/image.svg', 'maNouvelleImageSVG');
-	Loader.addStyle('/chemin/feuilleDeStyle.css', 'maNouvelleFeuilleDeStyle');
-	Loader.addScript('/chemin/script.js', 'monNouveauScript');
-	Loader.addComponent('/chemin/feuilleDeStyleDuComposent.css', '/chemin/scriptDuComposent.js', 'monNouveauComposent');
+// Adding new static resources
+Loader.addSVG('path/image.svg', 'myNewSVGimage');
+Loader.addStyle('path/styleSheet.css', 'myNewStyleSheet');
+Loader.addScript('path/script.js', 'myNewScript');
+Loader.addComponent('path/componentStyleSheet.css', 'path/componentScript.js', 'myNewComponent');
 	
-	// Redéfinir la fonction this.onload
-	Loader.onload = function()
-	{
-		alert("Mes nouvelles ressources sont chargées ! ");
+// Redefining the this.onload function
+Loader.onload = function()
+{
+	alert("My new resources have been loaded! ");
 		
-		// Instructions à exécuter après chargement des nouvelles ressources
-		// ...
-	};
+	// Code to run after new resources loading
+	// ...
+};
 	
-	// Déclenchement du chargement des nouvelles ressources
-	Loader.load();
+// Start loading of the new resources
+Loader.load();
+```
+
+## Dynamic loading of a single additional static resource
+
+The following codes can be inserted anywhere in the project.
+
+### Loading a vector image in SVG format
+
+```javascript
+Loader.useSVG('path/image.svg', 'myNewSVGimage', function() 
+{
+	alert("My new SVG image is loaded! ");
+		
+	// Code to run after new resource loading
+	// ...
+});
+```
+
+### Loading a style sheet
+
+```javascript
+Loader.useStyle('path/styleSheet.css', 'myNewStyleSheet', function() 
+{
+	alert("My new style sheet is loaded! ");
+		
+	// Code to run after new resource loading
+	// ...
+});
+```
+
+### Loading a Javascript file
+
+```javascript
+Loader.useScript('path/script.js', 'myNewScript', function() 
+{
+	alert("Moy new script is loaded! ");
+		
+	// Code to run after new resource loading
+	// ...
+});
+```
+
+### Loading a component
+
+```javascript
+Loader.useComponent('path/componentStyleSheet.css', 'path/componentScript.js', 'myNewComponent', function() 
+{
+	alert("My new component is loaded! ");
+		
+	// Code to run after new resource loading
+	// ...
+});
 ```
