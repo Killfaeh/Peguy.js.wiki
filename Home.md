@@ -11,6 +11,7 @@
 **The rest of the documentation is currently being written.**
 
 * Global events
+* Signals
 * Ready-to-use components
 * Canvas 2D
 * Canvas 3D
