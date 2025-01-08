@@ -63,7 +63,7 @@
 			var Loader = new Loader('path/to/', 'Default');
 
 			// Loading optional library modules.
-			Loader.addModules(['kanban', 'contentEditable', 'math', 'charts', 'nodes', 'canvas2D']); // All available modules
+			Loader.addModules(['kanban', 'contentEditable', 'math', 'charts', 'nodes', 'canvas2D', 'canvas3D']); // All available modules
 				
 			// Here we declare the additional static resources to be loaded by the Loader.
 			// Examples : 
