@@ -14,7 +14,7 @@ Add installation instruction
 
 * Global events
 * Signals
-* Ready-to-use components
+* Ready-to-use components (common, classic, mobile)
 * Create forms
 * Canvas 2D
 * Canvas 3D
