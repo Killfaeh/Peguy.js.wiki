@@ -65,7 +65,7 @@ Framework initialization code with a view manager.
 			var Loader = new Loader('path/to/', 'Default');
 
 			// Loading optional library modules.
-			Loader.addModules(['kanban', 'contentEditable', 'math', 'charts', 'nodes', 'canvas2D', 'canvas3D']); // All available modules
+			Loader.addModules(['kanban', 'contentEditable', 'codeEditor', 'math', 'charts', 'nodes', 'canvas2D', 'canvas3D']); // All available modules
 				
 			// Here we declare the additional static resources to be loaded by the Loader.
 			// The view manager is a custom object, so it must be added here.
