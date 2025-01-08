@@ -18,3 +18,4 @@ Add installation instruction
 * Create forms
 * Canvas 2D
 * Canvas 3D
+* Development tools
