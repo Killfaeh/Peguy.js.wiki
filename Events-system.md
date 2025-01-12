@@ -12,4 +12,6 @@ It prevents the triggering of events attached to nodes which contain the node th
 **Window events:** onBlur, onFocus<br/>
 **Graphic palette:** onPointerDown, onPointerMove, onPointerUp<br/>
 
+<!-- Cas particulier des événements clavier -->
+
 ## Global events
