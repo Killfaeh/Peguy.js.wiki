@@ -3,7 +3,7 @@
 
 List of available events : 
 
-Mouse events : onClick, onDblClick, onMouseDown, onMouseMove, onMouseUp, onMouseWheel, onContextMenu</br>
+Mouse events : onClick, onDblClick, onMouseDown, onMouseMove, onMouseUp, onMouseWheel, onContextMenu
 
 Keyboard events : onKeyDown, onKeyUp</br>
 
