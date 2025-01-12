@@ -1,5 +1,7 @@
+Péguy.js has its own Javascript event system overlay. 
+It prevents the triggering of events attached to nodes which contain the node that triggered the event.
 
-## Events system
+## Events on components
 
 ### List of available events
 
