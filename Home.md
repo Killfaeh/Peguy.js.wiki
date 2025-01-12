@@ -12,7 +12,7 @@
 
 [Structure a project](https://github.com/Killfaeh/Peguy.js/wiki/Structure-a-project)
 
-[Global events](https://github.com/Killfaeh/Peguy.js/wiki/Global-events)
+[Events system](https://github.com/Killfaeh/Peguy.js/wiki/Events-system)
 
 **The rest of the documentation is currently being written.**
 
