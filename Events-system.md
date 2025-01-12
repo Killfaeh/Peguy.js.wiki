@@ -1,0 +1,3 @@
+# Events system
+
+# Global events
