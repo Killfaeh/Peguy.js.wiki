@@ -12,9 +12,10 @@
 
 [Structure a project](https://github.com/Killfaeh/Peguy.js/wiki/Structure-a-project)
 
+[Global events](https://github.com/Killfaeh/Peguy.js/wiki/Global-events)
+
 **The rest of the documentation is currently being written.**
 
-* Global events
 * Signals
 * Ready-to-use components (common, classic, mobile)
 * Create forms
