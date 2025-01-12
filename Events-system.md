@@ -8,6 +8,6 @@
 **Drag & drop events:** onDrag, onDragStart, onDragEnd, onDragOver, onDragEnter, onDragLeave, onDragExit, onDrop<br/>
 **Touch events:** onGestureStart, onGestureChange, onGestureEnd<br/>
 **Window events:** onBlur, onFocus<br/>
-**Graphic palette :** onPointerDown, onPointerMove, onPointerUp<br/>
+**Graphic palette:** onPointerDown, onPointerMove, onPointerUp<br/>
 
 ## Global events
