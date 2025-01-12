@@ -1,3 +1,3 @@
-# Events system
+## Events system
 
-# Global events
+## Global events
