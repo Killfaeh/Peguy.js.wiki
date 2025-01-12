@@ -1,7 +1,7 @@
 
 ## Events system
 
-List of available events : 
+### List of available events
 
 **Mouse events:** onClick, onDblClick, onMouseDown, onMouseMove, onMouseUp, onMouseWheel, onContextMenu<br/>
 **Keyboard events:** onKeyDown, onKeyUp<br/>
