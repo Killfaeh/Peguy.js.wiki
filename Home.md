@@ -4,6 +4,8 @@
 
 [Create an application with Péguy.js](https://github.com/Killfaeh/Peguy.js/wiki/Create-an-application-with-P%C3%A9guy.js)
 
+## Coding with Péguy.js
+
 [Dynamic loading](https://github.com/Killfaeh/Peguy.js/wiki/Dynamic-loading)
 
 [Create customized components](https://github.com/Killfaeh/Peguy.js/wiki/Create-customized-components)
