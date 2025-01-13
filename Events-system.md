@@ -91,5 +91,58 @@ myNode2.focus(); // Remove the focus from all other nodes and give the focus to 
 
 Some times you will need to attach some events at the root level of the DOM tree. 
 But Péguy.js attachs already many events at this level for its internal functioning. 
-So, you can't attach these events the same than on other components.
+So, you can't attach these events the same than on other components.<br/>
 
+To attach events at the root level, you can use one of these methods.
+
+```javascript
+
+Events.addClickEvent(function($event) { /* Do something */ };
+Events.addDblClickEvent(function($event) { /* Do something */ };
+Events.addMouseDownEvent(function($event) { /* Do something */ };
+Events.addMouseMoveEvent(function($event) { /* Do something */ };
+Events.addMouseUpEvent(function($event) { /* Do something */ };
+Events.addDragEvent(function($event) { /* Do something */ };
+Events.addDragStartEvent(function($event) { /* Do something */ };
+Events.addDragEndEvent(function($event) { /* Do something */ };
+Events.addDragOverEvent(function($event) { /* Do something */ };
+Events.addDragEnterEvent(function($event) { /* Do something */ };
+Events.addDragLeaveEvent(function($event) { /* Do something */ };
+Events.addDragExitEvent(function($event) { /* Do something */ };
+Events.addDropEvent(function($event) { /* Do something */ };
+Events.addContextMenuEvent(function($event) { /* Do something */ };
+Events.addMouseWheelEvent(function($event) { /* Do something */ };
+Events.addGestureStartEvent(function($event) { /* Do something */ };
+Events.addGestureChangeEvent(function($event) { /* Do something */ };
+Events.addGestureEndEvent(function($event) { /* Do something */ };
+Events.addBlurEvent(function($event) { /* Do something */ };
+Events.addFocusEvent(function($event) { /* Do something */ };
+
+```
+
+To remove events from the root level, you can use one of these methods.
+
+```javascript
+
+Events.removeClickEvent(function($event) { /* Do something */ };
+Events.removeDblClickEvent(function($event) { /* Do something */ };
+Events.removeMouseDownEvent(function($event) { /* Do something */ };
+Events.removeMouseMoveEvent(function($event) { /* Do something */ };
+Events.removeMouseUpEvent(function($event) { /* Do something */ };
+Events.removeDragEvent(function($event) { /* Do something */ };
+Events.removeDragStartEvent(function($event) { /* Do something */ };
+Events.removeDragEndEvent(function($event) { /* Do something */ };
+Events.removeDragOverEvent(function($event) { /* Do something */ };
+Events.removeDragEnterEvent(function($event) { /* Do something */ };
+Events.removeDragLeaveEvent(function($event) { /* Do something */ };
+Events.removeDragExitEvent(function($event) { /* Do something */ };
+Events.removeDropEvent(function($event) { /* Do something */ };
+Events.removeContextMenuEvent(function($event) { /* Do something */ };
+Events.removeMouseWheelEvent(function($event) { /* Do something */ };
+Events.removeGestureStartEvent(function($event) { /* Do something */ };
+Events.removeGestureChangeEvent(function($event) { /* Do something */ };
+Events.removeGestureEndEvent(function($event) { /* Do something */ };
+Events.removeBlurEvent(function($event) { /* Do something */ };
+Events.removeFocusEvent(function($event) { /* Do something */ };
+
+```
