@@ -80,11 +80,11 @@ You can remove the focus from the component by using the * *blur* * method or by
 
 Example:
 ```javascript
-myNode1.blur();
+myNode1.blur(); // Remove the focus from myNode1
 
 // or
 
-myNode2.focus();
+myNode2.focus(); // Remove the focus from all other nodes and give the focus to myNode2
 ```
 
 ## Global events
