@@ -18,9 +18,7 @@
 
 ### Ready-to-use components
 
-
-
-autoCompleteKeyValue, checkBox, comboBox, infoPopup, inputCheckBox, inputFile, inputSearch, slider, select,  switch, 
+[Input components](https://github.com/Killfaeh/Peguy.js/wiki/Input-components)
 
 dropFilesZone, 
 
