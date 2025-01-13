@@ -51,7 +51,7 @@ myNode.onClick.push(function($event)
 **Keyboard events:** onKeyDown, onKeyUp<br/>
 **Drag & drop events:** onDrag, onDragStart, onDragEnd, onDragOver, onDragEnter, onDragLeave, onDragExit, onDrop<br/>
 **Touch events:** onGestureStart, onGestureChange, onGestureEnd<br/>
-**Window events:** onBlur, onFocus<br/>
+**Browser events:** onBlur, onFocus<br/>
 <!-- **Graphic palette:** onPointerDown, onPointerMove, onPointerUp<br/> On verra ça plus tard, quand j'aurai fait un vrai projet avec -->
 <!-- Raccourcis clavier -->
 
