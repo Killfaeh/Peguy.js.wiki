@@ -19,7 +19,7 @@ var checked = checkBox.isChecked();
 
 Test it (link)
 
-### inputCheckBox
+### InputCheckBox
 
 ```javascript
 // Create the input check box.
