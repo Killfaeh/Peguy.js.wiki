@@ -76,7 +76,7 @@ myNode.onKeyDown = function($event)
 myNode.focus();
 ```
 
-You can remove the focus from the component by using the * *blur* * method or by giving the focus to another component.
+You can remove the focus from the component by using the *blur* method or by giving the focus to another component.
 
 Example:
 ```javascript
