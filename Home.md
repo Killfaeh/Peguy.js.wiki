@@ -14,9 +14,10 @@
 
 [Events system](https://github.com/Killfaeh/Peguy.js/wiki/Events-system)
 
+[Signals & slots](https://github.com/Killfaeh/Peguy.js/wiki/Signals-&-Slots)
+
 **The rest of the documentation is currently being written.**
 
-* Signals
 * Ready-to-use components (common, classic, mobile)
 * Create forms
 <!-- * Canvas 2D -->
