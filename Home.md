@@ -18,18 +18,21 @@
 
 ### Ready-to-use components
 
-autoCompleteKeyValue, checkBox, comboBox, infoPopup, inputCheckBox, inputFile, inputSearch, slider, switch, labelList, 
+autoCompleteKeyValue, checkBox, comboBox, infoPopup, inputCheckBox, inputFile, inputSearch, slider, select,  switch, dropFilesZone, 
 
 contextMenu, contextPalette, contextPanel, 
 
-confirmPopup, imagePopup, popup, savePopup, 
+confirmPopup, imagePopup, popup, savePopup, selectColorPopup, freezeScreen, 
 
-button, buttonsMenu, iconsMenu, IDIcon, toolsBar, 
+button, buttonsMenu, iconsMenu, IDIcon, toolsBar, editCommandsBar, 
 
-accordion, checkBoxList, colorPalette, colorPicket, 
-dropFilesZone, editCommandsBar, freezeScreen, horizontalSlide, 
-kanban, listBox, menuBar, nodesPanel, notificationsManager, 
-progressBar, radioList, scrollPanel, select, selectColorPopup, tabManager, tree, verticalSlide
+checkBoxList, radioList, labelList, listBox, 
+
+horizontalSlide, verticalSlide
+
+colorPalette, colorPicker, 
+
+menuBar, notificationsManager, accordion, kanban, nodesPanel, scrollPanel, tabManager, tree, progressBar, 
 
 **The rest of the documentation is currently being written.**
 
