@@ -17,3 +17,5 @@
 [Events system](https://github.com/Killfaeh/Peguy.js/wiki/Events-system)
 
 [Signals & slots](https://github.com/Killfaeh/Peguy.js/wiki/Signals-&-Slots)
+
+[Input components](https://github.com/Killfaeh/Peguy.js/wiki/Input-components)
