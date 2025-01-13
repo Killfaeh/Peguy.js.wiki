@@ -24,6 +24,8 @@ Events.connect('slotName', function()
 }, null);
 ```
 
+You can add several function to a same slot.<br/>
+
 Unconnect a slot.
 
 ```javascript
