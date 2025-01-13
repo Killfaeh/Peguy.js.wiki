@@ -146,3 +146,83 @@ Events.removeBlurEvent(function($event) { /* Do something */ };
 Events.removeFocusEvent(function($event) { /* Do something */ };
 
 ```
+
+## Generic keyboard shortcuts
+
+Some generic keyboard shortcuts are already implemented, so you just need to attach a function to them.
+
+```javascript
+
+// When the user push the keys ctrl+A (PC) or cmd+A
+Events.selectAll = function($event)
+{
+	// $event is a native Event object
+	// Do something
+	// ...
+};
+
+// When the user push the keys ctrl+C (PC) or cmd+C
+Events.copy = function($event)
+{
+	// $event is a native Event object
+	// Do something
+	// ...
+};
+
+// When the user push the keys ctrl+X (PC) or cmd+X
+Events.cut = function($event)
+{
+	// $event is a native Event object
+	// Do something
+	// ...
+};
+
+// When the user push the keys ctrl+V (PC) or cmd+V
+Events.paste = function($event)
+{
+	// $event is a native Event object
+	// Do something
+	// ...
+};
+
+// When the user push the keys ctrl+Z (PC) or cmd+Z
+Events.undo = function($event)
+{
+	// $event is a native Event object
+	// Do something
+	// ...
+};
+
+// When the user push the keys ctrl+shift+Z (PC) or cmd+shift+Z
+Events.redo = function($event)
+{
+	// $event is a native Event object
+	// Do something
+	// ...
+};
+
+// When the user push the keys ctrl+S (PC) or cmd+S
+Events.save = function($event)
+{
+	// $event is a native Event object
+	// Do something
+	// ...
+};
+
+// When the user push the keys ctrl+shift+S (PC) or cmd+shift+S
+Events.saveAs = function($event)
+{
+	// $event is a native Event object
+	// Do something
+	// ...
+};
+
+// When the user push the keys ctrl+W (PC) or cmd+W
+Events.close = function($event)
+{
+	// $event is a native Event object
+	// Do something
+	// ...
+};
+
+```
