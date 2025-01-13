@@ -28,7 +28,7 @@ confirmPopup, imagePopup, popup, savePopup, selectColorPopup, freezeScreen, info
 
 button, buttonsMenu, iconsMenu, IDIcon, toolsBar, editCommandsBar, 
 
-checkBoxList, radioList, labelList, listBox, 
+labelList, listBox, 
 
 horizontalSlide, verticalSlide
 
