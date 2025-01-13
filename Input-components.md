@@ -59,7 +59,8 @@ for (var i = 0; i < 6; i++)
 }
 
 // Create the check box list.
-var checkBoxList = new CheckBoxList('checkBoxList', checkBoxListOptions, 2, false);
+var nbColumns = 2;
+var checkBoxList = new CheckBoxList('checkBoxList', checkBoxListOptions, nbColumns, false);
 
 // Define the events triggered by the check box list.
 checkBoxList.onChange = function()
