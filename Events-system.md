@@ -11,6 +11,7 @@ It prevents the triggering of events attached to nodes which contain the node th
 **Touch events:** onGestureStart, onGestureChange, onGestureEnd<br/>
 **Window events:** onBlur, onFocus<br/>
 <!-- **Graphic palette:** onPointerDown, onPointerMove, onPointerUp<br/> -->
+<!-- Raccourcis clavier -->
 
 <!-- Cas particulier des événements clavier -->
 
