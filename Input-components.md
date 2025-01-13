@@ -1,1 +1,1 @@
-autoCompleteKeyValue, checkBox, comboBox, infoPopup, inputCheckBox, inputFile, inputSearch, slider, select, switch,
+autoCompleteKeyValue, checkBox, comboBox, inputCheckBox, inputFile, inputSearch, slider, select, switch,
