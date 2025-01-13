@@ -1,5 +1,7 @@
 checkBox, 
 inputCheckBox, 
+checkBoxList, 
+radioList, 
 switch,
 select, 
 comboBox, 
