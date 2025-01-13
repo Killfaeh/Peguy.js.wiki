@@ -37,6 +37,4 @@ menuBar, notificationsManager, accordion, kanban, nodesPanel, scrollPanel, tabMa
 **The rest of the documentation is currently being written.**
 
 * Create forms
-<!-- * Canvas 2D -->
-<!-- * Canvas 3D -->
 * Development tools
