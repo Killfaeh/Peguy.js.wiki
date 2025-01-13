@@ -5,8 +5,8 @@ This makes event management easier than with the native system.
 ## Table of content
 
 1. [Events on components](#events-on-components)
-2. [Global events](global-events)
-3. [Generic keyboard shortcuts](generic-keyboard-shortcuts)
+2. [Global events](#global-events)
+3. [Generic keyboard shortcuts](#generic-keyboard-shortcuts)
 
 ## Events on components
 
