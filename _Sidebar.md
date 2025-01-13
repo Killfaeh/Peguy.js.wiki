@@ -15,3 +15,5 @@
 [Structure a project](https://github.com/Killfaeh/Peguy.js/wiki/Structure-a-project)
 
 [Events system](https://github.com/Killfaeh/Peguy.js/wiki/Events-system)
+
+[Signals & slots](https://github.com/Killfaeh/Peguy.js/wiki/Signals-&-Slots)
