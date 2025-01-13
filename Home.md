@@ -16,6 +16,8 @@
 
 [Signals & slots](https://github.com/Killfaeh/Peguy.js/wiki/Signals-&-Slots)
 
+### Ready-to-use components
+
 **The rest of the documentation is currently being written.**
 
 * Ready-to-use components (common, classic, mobile)
