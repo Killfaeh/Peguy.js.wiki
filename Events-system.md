@@ -88,3 +88,8 @@ myNode2.focus(); // Remove the focus from all other nodes and give the focus to 
 ```
 
 ## Global events
+
+Some times you will need to attach some events at the root level of the DOM tree. 
+But Péguy.js attachs already many events at this level for its internal functioning. 
+So, you can't attach these events the same than on other components.
+
