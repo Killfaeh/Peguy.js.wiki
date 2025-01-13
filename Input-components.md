@@ -41,7 +41,39 @@ var checked = inputCheckBox.isChecked();
 
 Test it (link)
 
-checkBoxList, 
+### CheckBoxList
+
+```javascript
+// Create the options list.
+
+var checkBoxListOptions = [];
+
+for (var i = 0; i < 6; i++)
+{
+	var checked = false;
+
+	if (i%2 === 0)
+		checked = true;
+
+	checkBoxListOptions.push({ label: "Option " + i, name: i, checked: checked });
+}
+
+// Create the check box list.
+var checkBoxList = new CheckBoxList('checkBoxList', checkBoxListOptions, 2, false);
+
+// Define the events triggered by the check box list.
+checkBoxList.onChange = function()
+{
+	// Do something
+};
+
+// Check or uncheck one option
+checkBoxList.setChecked(3, true);
+
+// Change entire state
+checkBoxList.setState({ 0: false, 1: true, 2: false, 3: true, 4: false, 5: true });
+```
+
 radioList, 
 switch,
 select, 
