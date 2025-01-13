@@ -18,9 +18,13 @@
 
 ### Ready-to-use components
 
+accordion, autoCompleteKeyValue, button, buttonsMenu, checkBox, checkBoxList, colorPalette, colorPicket, comboBox, confirmPopup, 
+contextMenu, contextPalette, contextPanel, dropFilesZone, editCommandsBar, freezeScreen, horizontalSlide, iconsMenu, IDIcon, imagePopup, 
+infoPopup, inputCheckBox, inputFile, inputSearch, kanban, labelList, listBox, menuBar, nodesPanel, notificationsManager, popup, 
+progressBar, radioList, savePopup, scrollPanel, select, selectColorPopup, slider, switch, tabManager, toolsBar, tree, verticalSlide
+
 **The rest of the documentation is currently being written.**
 
-* Ready-to-use components (common, classic, mobile)
 * Create forms
 <!-- * Canvas 2D -->
 <!-- * Canvas 3D -->
