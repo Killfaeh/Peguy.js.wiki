@@ -6,7 +6,7 @@ If the node is not attached in the DOM tree, the slot can't be triggered.
 ```javascript
 var myNode = new Component('<div></div>');
 
-Events.connect('eventName', function() 
+Events.connect('slotName', function() 
 {
 	// Do something
 	// ...
@@ -17,7 +17,7 @@ Connect a function to a slot but no node.<br/>
 Slots which are not connected to a node are always triggered when they are called.
 
 ```javascript
-Events.connect('eventName', function() 
+Events.connect('slotName', function() 
 {
 	// Do something
 	// ...
@@ -33,7 +33,7 @@ var myFunction = function()
 	// ...
 };
 
-Events.unconnect('eventName', myFunction);
+Events.unconnect('slotName', myFunction);
 ```
 Unconnect all slot.
 
@@ -46,5 +46,5 @@ Emit a signal which will trigger the functions stored in the slot.
 ```javascript
 var args = [arg0, arg1, arg2];
 
-Events.emit('eventName', args);
+Events.emit('slotName', args);
 ```
