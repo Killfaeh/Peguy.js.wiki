@@ -18,7 +18,11 @@
 
 ### Ready-to-use components
 
-autoCompleteKeyValue, checkBox, comboBox, infoPopup, inputCheckBox, inputFile, inputSearch, slider, select,  switch, dropFilesZone, 
+
+
+autoCompleteKeyValue, checkBox, comboBox, infoPopup, inputCheckBox, inputFile, inputSearch, slider, select,  switch, 
+
+dropFilesZone, 
 
 contextMenu, contextPalette, contextPanel, 
 
