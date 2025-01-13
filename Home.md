@@ -24,7 +24,7 @@ dropFilesZone,
 
 contextMenu, contextPalette, contextPanel, 
 
-confirmPopup, imagePopup, popup, savePopup, selectColorPopup, freezeScreen, 
+confirmPopup, imagePopup, popup, savePopup, selectColorPopup, freezeScreen, infoPopup, 
 
 button, buttonsMenu, iconsMenu, IDIcon, toolsBar, editCommandsBar, 
 
