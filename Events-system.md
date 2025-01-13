@@ -2,6 +2,12 @@ Péguy.js has its own Javascript event system. <br/>
 It prevents the triggering of events attached to nodes which contain the node that triggered the current event. 
 This makes event management easier than with the native system.
 
+## Table of content
+
+1. [Events on components](#events-on-components)
+2. [Global events](global-events)
+3. [Generic keyboard shortcuts](generic-keyboard-shortcuts)
+
 ## Events on components
 
 There are 2 ways of attaching events to a node : the single action and the array of actions.<br/>
