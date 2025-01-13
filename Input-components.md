@@ -74,6 +74,8 @@ checkBoxList.setChecked(3, true);
 checkBoxList.setState({ 0: false, 1: true, 2: false, 3: true, 4: false, 5: true });
 ```
 
+Test it (link)
+
 radioList, 
 switch,
 select, 
