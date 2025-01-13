@@ -19,8 +19,28 @@ var checked = checkBox.isChecked();
 
 Test it (link)
 
-checkBox, 
-inputCheckBox, 
+### inputCheckBox
+
+```javascript
+// Create the input check box.
+var isHTML = false; // Define if the displayed label supports HTML or not.
+var inputCheckBox = new InputCheckBox('myCheckbox', 'My check box', false, isHTML);
+
+// Define the events triggered by the input check box.
+inputCheckBox.onChange = function($checked)
+{
+	// Do something
+};
+
+// Set check state of the input check box
+inputCheckBox.setChecked(true);
+
+// Get check state of the input check box
+var checked = inputCheckBox.isChecked();
+```
+
+Test it (link)
+
 checkBoxList, 
 radioList, 
 switch,
