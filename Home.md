@@ -36,7 +36,9 @@
 
 [NotificationsManager](https://github.com/Killfaeh/Peguy.js/wiki/NotificationsManager)
 
-accordion, kanban, nodesPanel, scrollPanel, tabManager, tree, progressBar, 
+[Accordion](https://github.com/Killfaeh/Peguy.js/wiki/Accordion)
+
+kanban, nodesPanel, scrollPanel, tabManager, tree, progressBar, 
 
 dropFilesZone, 
 
