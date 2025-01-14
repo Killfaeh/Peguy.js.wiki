@@ -50,7 +50,7 @@
 
 [ProgressBar](https://github.com/Killfaeh/Peguy.js/wiki/ProgressBar)
 
-dropFilesZone, 
+[DropFilesZone](https://github.com/Killfaeh/Peguy.js/wiki/DropFilesZone)
 
 **The rest of the documentation is currently being written.**
 
