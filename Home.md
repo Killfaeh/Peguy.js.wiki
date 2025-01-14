@@ -20,7 +20,7 @@
 
 [Input components](https://github.com/Killfaeh/Peguy.js/wiki/Input-components)
 
-confirmPopup, imagePopup, popup, savePopup, selectColorPopup, freezeScreen, infoPopup, 
+[Popup components](https://github.com/Killfaeh/Peguy.js/wiki/Popup-components)
 
 contextMenu, contextPalette, contextPanel, 
 
