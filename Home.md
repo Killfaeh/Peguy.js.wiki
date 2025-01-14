@@ -38,7 +38,9 @@
 
 [Accordion](https://github.com/Killfaeh/Peguy.js/wiki/Accordion)
 
-kanban, nodesPanel, scrollPanel, tabManager, tree, progressBar, 
+[Kanban](https://github.com/Killfaeh/Peguy.js/wiki/Kanban)
+
+nodesPanel, scrollPanel, tabManager, tree, progressBar, 
 
 dropFilesZone, 
 
