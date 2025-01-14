@@ -44,7 +44,9 @@
 
 [ScrollPanel](https://github.com/Killfaeh/Peguy.js/wiki/ScrollPanel)
 
-tabManager, tree, progressBar, 
+[TabManager](https://github.com/Killfaeh/Peguy.js/wiki/TabManager)
+
+tree, progressBar, 
 
 dropFilesZone, 
 
