@@ -24,6 +24,8 @@
 
 [Popup components](https://github.com/Killfaeh/Peguy.js/wiki/Popup-components)
 
+[MenuBar](https://github.com/Killfaeh/Peguy.js/wiki/MenuBar)
+
 [Context menu components](https://github.com/Killfaeh/Peguy.js/wiki/Context-menu-components)
 
 [Buttons and icons components](https://github.com/Killfaeh/Peguy.js/wiki/Buttons-and-icons-components)
@@ -33,8 +35,6 @@
 [Slides between panels](https://github.com/Killfaeh/Peguy.js/wiki/Slides-between-panels)
 
 [Color selector components](https://github.com/Killfaeh/Peguy.js/wiki/Color-selector-components)
-
-[MenuBar](https://github.com/Killfaeh/Peguy.js/wiki/MenuBar)
 
 [NotificationsManager](https://github.com/Killfaeh/Peguy.js/wiki/NotificationsManager)
 
