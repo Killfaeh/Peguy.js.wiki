@@ -34,7 +34,9 @@
 
 [Menu components](https://github.com/Killfaeh/Peguy.js/wiki/Menu-components)
 
-notificationsManager, accordion, kanban, nodesPanel, scrollPanel, tabManager, tree, progressBar, 
+[NotificationsManager](https://github.com/Killfaeh/Peguy.js/wiki/NotificationsManager)
+
+accordion, kanban, nodesPanel, scrollPanel, tabManager, tree, progressBar, 
 
 dropFilesZone, 
 
