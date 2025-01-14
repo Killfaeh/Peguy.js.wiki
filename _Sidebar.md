@@ -49,3 +49,5 @@
 [TabManager](https://github.com/Killfaeh/Peguy.js/wiki/TabManager)
 
 [Tree](https://github.com/Killfaeh/Peguy.js/wiki/Tree)
+
+[ProgressBar](https://github.com/Killfaeh/Peguy.js/wiki/ProgressBar)
