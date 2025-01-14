@@ -26,7 +26,7 @@
 
 [Buttons and icons components](https://github.com/Killfaeh/Peguy.js/wiki/Buttons-and-icons-components)
 
-labelList, listBox, 
+[List components](https://github.com/Killfaeh/Peguy.js/wiki/List-components)
 
 horizontalSlide, verticalSlide
 
