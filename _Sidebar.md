@@ -39,3 +39,5 @@
 [NotificationsManager](https://github.com/Killfaeh/Peguy.js/wiki/NotificationsManager)
 
 [Accordion](https://github.com/Killfaeh/Peguy.js/wiki/Accordion)
+
+[Kanban](https://github.com/Killfaeh/Peguy.js/wiki/Kanban)
