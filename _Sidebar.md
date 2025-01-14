@@ -51,3 +51,5 @@
 [Tree](https://github.com/Killfaeh/Peguy.js/wiki/Tree)
 
 [ProgressBar](https://github.com/Killfaeh/Peguy.js/wiki/ProgressBar)
+
+[DropFilesZone](https://github.com/Killfaeh/Peguy.js/wiki/DropFilesZone)
