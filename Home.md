@@ -46,7 +46,9 @@
 
 [TabManager](https://github.com/Killfaeh/Peguy.js/wiki/TabManager)
 
-tree, progressBar, 
+[Tree](https://github.com/Killfaeh/Peguy.js/wiki/Tree)
+
+progressBar, 
 
 dropFilesZone, 
 
