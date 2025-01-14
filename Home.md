@@ -30,7 +30,7 @@
 
 [Slides between panels](https://github.com/Killfaeh/Peguy.js/wiki/Slides-between-panels)
 
-colorPalette, colorPicker, 
+[Color selector components](https://github.com/Killfaeh/Peguy.js/wiki/Color-selector-components)
 
 menuBar, notificationsManager, accordion, kanban, nodesPanel, scrollPanel, tabManager, tree, progressBar, 
 
