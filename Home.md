@@ -24,7 +24,7 @@
 
 [Context menu components](https://github.com/Killfaeh/Peguy.js/wiki/Context-menu-components)
 
-button, buttonsMenu, iconsMenu, IDIcon, toolsBar, editCommandsBar, 
+[Buttons and icons components](https://github.com/Killfaeh/Peguy.js/wiki/Buttons-and-icons-components)
 
 labelList, listBox, 
 
