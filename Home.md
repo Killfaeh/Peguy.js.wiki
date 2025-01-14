@@ -34,7 +34,7 @@ colorPalette, colorPicker,
 
 menuBar, notificationsManager, accordion, kanban, nodesPanel, scrollPanel, tabManager, tree, progressBar, 
 
-dropFilesZone, freezeScreen,
+dropFilesZone, 
 
 **The rest of the documentation is currently being written.**
 
