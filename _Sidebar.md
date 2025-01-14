@@ -45,3 +45,5 @@
 [NodesPanel](https://github.com/Killfaeh/Peguy.js/wiki/NodesPanel)
 
 [ScrollPanel](https://github.com/Killfaeh/Peguy.js/wiki/ScrollPanel)
+
+[TabManager](https://github.com/Killfaeh/Peguy.js/wiki/TabManager)
