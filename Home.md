@@ -32,7 +32,7 @@
 
 [Color selector components](https://github.com/Killfaeh/Peguy.js/wiki/Color-selector-components)
 
-[Menu components](https://github.com/Killfaeh/Peguy.js/wiki/Menu-components)
+[MenuBar](https://github.com/Killfaeh/Peguy.js/wiki/MenuBar)
 
 [NotificationsManager](https://github.com/Killfaeh/Peguy.js/wiki/NotificationsManager)
 
