@@ -41,3 +41,5 @@
 [Accordion](https://github.com/Killfaeh/Peguy.js/wiki/Accordion)
 
 [Kanban](https://github.com/Killfaeh/Peguy.js/wiki/Kanban)
+
+[NodesPanel](https://github.com/Killfaeh/Peguy.js/wiki/NodesPanel)
