@@ -40,7 +40,9 @@
 
 [Kanban](https://github.com/Killfaeh/Peguy.js/wiki/Kanban)
 
-nodesPanel, scrollPanel, tabManager, tree, progressBar, 
+[NodesPanel](https://github.com/Killfaeh/Peguy.js/wiki/NodesPanel)
+
+scrollPanel, tabManager, tree, progressBar, 
 
 dropFilesZone, 
 
