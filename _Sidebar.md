@@ -43,3 +43,5 @@
 [Kanban](https://github.com/Killfaeh/Peguy.js/wiki/Kanban)
 
 [NodesPanel](https://github.com/Killfaeh/Peguy.js/wiki/NodesPanel)
+
+[ScrollPanel](https://github.com/Killfaeh/Peguy.js/wiki/ScrollPanel)
