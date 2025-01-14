@@ -139,3 +139,15 @@ selectColorPopup.onCancel = function()
 PEGUY.appendToScreen(selectColorPopup);
 ```
 Test it (link)
+
+### FreezeScreen
+
+```javascript
+var html = '<p>Please wait...</p>';
+
+// Create a freeze screen.
+var freezeScreen = new FreezeScreen(html);
+
+PEGUY.appendToScreen(freezeScreen);
+```
+Test it (link)
