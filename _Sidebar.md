@@ -37,3 +37,5 @@
 [MenuBar](https://github.com/Killfaeh/Peguy.js/wiki/MenuBar)
 
 [NotificationsManager](https://github.com/Killfaeh/Peguy.js/wiki/NotificationsManager)
+
+[Accordion](https://github.com/Killfaeh/Peguy.js/wiki/Accordion)
