@@ -25,3 +25,5 @@
 [Popup components](https://github.com/Killfaeh/Peguy.js/wiki/Popup-components)
 
 [Context menu components](https://github.com/Killfaeh/Peguy.js/wiki/Context-menu-components)
+
+[Buttons and icons components](https://github.com/Killfaeh/Peguy.js/wiki/Buttons-and-icons-components)
