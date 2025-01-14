@@ -20,11 +20,9 @@
 
 [Input components](https://github.com/Killfaeh/Peguy.js/wiki/Input-components)
 
-dropFilesZone, 
+confirmPopup, imagePopup, popup, savePopup, selectColorPopup, freezeScreen, infoPopup, 
 
 contextMenu, contextPalette, contextPanel, 
-
-confirmPopup, imagePopup, popup, savePopup, selectColorPopup, freezeScreen, infoPopup, 
 
 button, buttonsMenu, iconsMenu, IDIcon, toolsBar, editCommandsBar, 
 
@@ -35,6 +33,8 @@ horizontalSlide, verticalSlide
 colorPalette, colorPicker, 
 
 menuBar, notificationsManager, accordion, kanban, nodesPanel, scrollPanel, tabManager, tree, progressBar, 
+
+dropFilesZone, 
 
 **The rest of the documentation is currently being written.**
 
