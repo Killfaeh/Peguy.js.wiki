@@ -33,3 +33,5 @@
 [Slides between panels](https://github.com/Killfaeh/Peguy.js/wiki/Slides-between-panels)
 
 [Color selector components](https://github.com/Killfaeh/Peguy.js/wiki/Color-selector-components)
+
+[Menu components](https://github.com/Killfaeh/Peguy.js/wiki/Menu-components)
