@@ -22,7 +22,7 @@
 
 [Popup components](https://github.com/Killfaeh/Peguy.js/wiki/Popup-components)
 
-contextMenu, contextPalette, contextPanel, 
+[Context menu components](https://github.com/Killfaeh/Peguy.js/wiki/Context-menu-components)
 
 button, buttonsMenu, iconsMenu, IDIcon, toolsBar, editCommandsBar, 
 
