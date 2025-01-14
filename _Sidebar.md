@@ -21,3 +21,5 @@
 **Ready-to-use components**
 
 [Input components](https://github.com/Killfaeh/Peguy.js/wiki/Input-components)
+
+[Popup components](https://github.com/Killfaeh/Peguy.js/wiki/Popup-components)
