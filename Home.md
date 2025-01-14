@@ -30,13 +30,13 @@
 
 [List components](https://github.com/Killfaeh/Peguy.js/wiki/List-components)
 
+[Accordion](https://github.com/Killfaeh/Peguy.js/wiki/Accordion)
+
 [Slides between panels](https://github.com/Killfaeh/Peguy.js/wiki/Slides-between-panels)
 
 [Color selector components](https://github.com/Killfaeh/Peguy.js/wiki/Color-selector-components)
 
 [NotificationsManager](https://github.com/Killfaeh/Peguy.js/wiki/NotificationsManager)
-
-[Accordion](https://github.com/Killfaeh/Peguy.js/wiki/Accordion)
 
 [Kanban](https://github.com/Killfaeh/Peguy.js/wiki/Kanban)
 
