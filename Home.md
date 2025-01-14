@@ -32,7 +32,9 @@
 
 [Color selector components](https://github.com/Killfaeh/Peguy.js/wiki/Color-selector-components)
 
-menuBar, notificationsManager, accordion, kanban, nodesPanel, scrollPanel, tabManager, tree, progressBar, 
+[Menu components](https://github.com/Killfaeh/Peguy.js/wiki/Menu-components)
+
+notificationsManager, accordion, kanban, nodesPanel, scrollPanel, tabManager, tree, progressBar, 
 
 dropFilesZone, 
 
