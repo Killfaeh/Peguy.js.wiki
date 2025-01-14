@@ -28,4 +28,5 @@ for (var i = 0; i < 5; i++)
 
 	tree.deselectAll();
 }
+```
 Test it (link)
