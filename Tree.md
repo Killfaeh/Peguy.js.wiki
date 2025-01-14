@@ -1,3 +1,4 @@
+```javascript
 // Create the tree
 var ordered = false;
 var tree = new Tree(ordered);
@@ -27,3 +28,4 @@ for (var i = 0; i < 5; i++)
 
 	tree.deselectAll();
 }
+Test it (link)
