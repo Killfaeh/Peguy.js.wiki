@@ -10,7 +10,7 @@ for (var i = 0; i < 5; i++)
 	listBox.addElement(listBoxItem);
 }
 ```
-Test it (link)
+[Test it](https://www.suiseipark.com/Demos/Applications/PeguyJS/Demos/Components/common/ListBox.html)
 
 ### LabelList
 
@@ -21,4 +21,4 @@ var labelList = LabelList();
 // Add a label
 labelList.addLabel(new Label('Label name'));
 ```
-Test it (link)
+[Test it](https://www.suiseipark.com/Demos/Applications/PeguyJS/Demos/Components/common/LabelList.html)
