@@ -17,7 +17,7 @@ checkBox.setChecked(true);
 var checked = checkBox.isChecked();
 ```
 
-Test it (link)
+[Test it](https://www.suiseipark.com/Demos/Applications/PeguyJS/Demos/Components/common/CheckBox.html)
 
 ### InputCheckBox
 
@@ -39,7 +39,7 @@ inputCheckBox.setChecked(true);
 var checked = inputCheckBox.isChecked();
 ```
 
-Test it (link)
+[Test it](https://www.suiseipark.com/Demos/Applications/PeguyJS/Demos/Components/common/InputCheckBox.html)
 
 ### CheckBoxList
 
@@ -75,7 +75,7 @@ checkBoxList.setChecked(3, true);
 checkBoxList.setState({ 0: false, 1: true, 2: false, 3: true, 4: false, 5: true });
 ```
 
-Test it (link)
+[Test it](https://www.suiseipark.com/Demos/Applications/PeguyJS/Demos/Components/common/CheckBoxList.html)
 
 ### RadioList
 
@@ -109,7 +109,7 @@ radioList.onChange = function()
 // Check one option
 radioList.setCurrentValue(3);
 ```
-Test it (link)
+[Test it](https://www.suiseipark.com/Demos/Applications/PeguyJS/Demos/Components/common/RadioList.html)
 
 ### Switch
 
@@ -123,7 +123,7 @@ switchInput.onChange = function()
 	// Do something
 };
 ```
-Test it (link)
+[Test it](https://www.suiseipark.com/Demos/Applications/PeguyJS/Demos/Components/common/Switch.html)
 
 ### Select
 
@@ -149,7 +149,7 @@ select.onChange = function()
 // Set the current value
 select.setCurrentValue(3);
 ```
-Test it (link)
+[Test it](https://www.suiseipark.com/Demos/Applications/PeguyJS/Demos/Components/common/Select.html)
 
 ### ComboBox
 
@@ -181,7 +181,7 @@ comboBox.onClose = function()
 // Set the current value
 comboBox.setCurrentValue(3);
 ```
-Test it (link)
+[Test it](https://www.suiseipark.com/Demos/Applications/PeguyJS/Demos/Components/common/ComboBox.html)
 
 ### InputSearch
 
@@ -203,7 +203,7 @@ inputSearch.onEmpty = function()
 	// Do something
 };
 ```
-Test it (link)
+[Test it](https://www.suiseipark.com/Demos/Applications/PeguyJS/Demos/Components/common/InputSearch.html)
 
 ### AutoCompleteKeyValue
 
@@ -230,7 +230,7 @@ autoComplete.onChange = function()
 // Select value by key
 autoComplete.selectByKey('vincent');
 ```
-Test it (link)
+[Test it](https://www.suiseipark.com/Demos/Applications/PeguyJS/Demos/Components/common/AutoCompleteKeyValue.html)
 
 ### InputFile
 
@@ -243,7 +243,7 @@ var multiple = false; // Define if it is allowed to select more than one file.
 
 var inputFile = InputFile(accept, capture, placeholder, name, multiple); 
 ```
-Test it (link)
+[Test it](https://www.suiseipark.com/Demos/Applications/PeguyJS/Demos/Components/common/InputFile.html)
 
 ### Slider
 
@@ -260,4 +260,4 @@ slider.onChange = function()
 	// Do something
 };
 ```
-Test it (link)
+[Test it](https://www.suiseipark.com/Demos/Applications/PeguyJS/Demos/Components/common/Slider.html)
