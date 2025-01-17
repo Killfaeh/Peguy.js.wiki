@@ -7,4 +7,4 @@ scrollPanel.setModifier(true);
 //scrollPanel.setLockWheel(true);
 //scrollPanel.setReverse(false);
 ```
-Test it (link)
+[Test it](https://www.suiseipark.com/Demos/Applications/PeguyJS/Demos/Components/common/ScrollPanel.html)
