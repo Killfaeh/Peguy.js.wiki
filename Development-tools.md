@@ -11,3 +11,9 @@ This tool is available online [here](https://www.suiseipark.com/Demos/Applicatio
 
 ## [Sandbox](https://www.suiseipark.com/Demos/Applications/PeguyJS/DevTools/sandbox.html)
 
+The sandbox is used to test some code.<br/>
+This tool is available online [here](https://www.suiseipark.com/Demos/Applications/PeguyJS/DevTools/sandbox.html).
+
+<div align="center">
+<img src="https://github.com/user-attachments/assets/e070a92f-81a4-4484-b0d2-cdfff0526831">
+</div>
