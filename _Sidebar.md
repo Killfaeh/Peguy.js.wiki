@@ -18,6 +18,8 @@
 
 [Signals & slots](https://github.com/Killfaeh/Peguy.js/wiki/Signals-&-Slots)
 
+[Development tools](https://github.com/Killfaeh/Peguy.js/wiki/Development-tools)
+
 **Ready-to-use components**
 
 [Input components](https://github.com/Killfaeh/Peguy.js/wiki/Input-components)
