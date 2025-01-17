@@ -52,10 +52,10 @@
 
 [DropFilesZone](https://github.com/Killfaeh/Peguy.js/wiki/DropFilesZone)
 
-**The rest of the documentation is currently being written.**
-
+### ---
 * Create forms
-* Development tools
+
+[Development tools](https://github.com/Killfaeh/Peguy.js/wiki/Development-tools)
 
 <!-- * Canvas 2D -->
 <!-- * Canvas 3D -->
