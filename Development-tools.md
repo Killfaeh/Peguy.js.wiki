@@ -21,25 +21,37 @@ You can generate 4 types of code : a simple wrapper (also named class), a Péguy
 ### Generate a simple class
 
 <div align="center">
-<img src="https://github.com/user-attachments/assets/96ac42ed-bc06-4738-81b7-c680cb6a524d">
+<img src="https://github.com/user-attachments/assets/35e701fa-84d8-4b55-a33e-1a4e0c4dabb7">
 </div>
 
 ### Generate a component
 
 <div align="center">
-<img src="https://github.com/user-attachments/assets/767366e5-67c3-4a08-ae74-2c0c4fcaff02">
+<img src="https://github.com/user-attachments/assets/2cf8a662-870e-404c-8d4f-56492085eedf">
+</div>
+
+<div align="center">
+<img src="https://github.com/user-attachments/assets/427350fd-7292-4010-8366-9545b29cc0b7">
+</div>
+
+<div align="center">
+<img src="https://github.com/user-attachments/assets/ac630047-6ddb-4095-95ae-b5741edfe6bb">
+</div>
+
+<div align="center">
+<img src="https://github.com/user-attachments/assets/cfdecd8e-1829-44fc-aab6-7b4565f23687">
 </div>
 
 ### Generate a 2D object for 2D canvas
 
 <div align="center">
-<img src="https://github.com/user-attachments/assets/9ee1d300-5f41-4fa6-b7db-60fdd21e978c">
+<img src="https://github.com/user-attachments/assets/950b1cd4-d200-43e8-b995-393e41701253">
 </div>
 
 ### Generate an HTML page
 
 <div align="center">
-<img src="https://github.com/user-attachments/assets/8024cf42-2998-4983-93fa-d03c7cbe8f87">
+<img src="https://github.com/user-attachments/assets/1e8036e3-ac44-406d-8f0d-233e51c8d196">
 </div>
 
 ## [Sandbox](https://www.suiseipark.com/Demos/Applications/PeguyJS/DevTools/sandbox.html)
