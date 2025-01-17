@@ -12,4 +12,4 @@ for (var i = 0; i < 5; i++)
 	accordion.addElement(accordionItem);
 }
 ```
-Test it (link)
+[Test it](https://www.suiseipark.com/Demos/Applications/PeguyJS/Demos/Components/common/Accordion.html)
