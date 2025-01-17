@@ -26,7 +26,7 @@ Events.addContextMenuEvent(function($event)
 	// No need to append the context menu. It appends itself to the main node.
 });
 ```
-Test it (link)
+[Test it](https://www.suiseipark.com/Demos/Applications/PeguyJS/Demos/Components/common/ContextMenu.html)
 
 ### ContextPalette
 
@@ -50,7 +50,7 @@ Events.addContextMenuEvent(function($event)
 	// No need to append the context palette. It appends itself to the main node.
 });
 ```
-Test it (link)
+[Test it](https://www.suiseipark.com/Demos/Applications/PeguyJS/Demos/Components/common/ContextPalette.html)
 
 ### ContextPanel
 
@@ -71,4 +71,4 @@ Events.addContextMenuEvent(function($event)
 	PEGUY.appendToScreen(contextPanel);
 });
 ```
-Test it (link)
+[Test it](https://www.suiseipark.com/Demos/Applications/PeguyJS/Demos/Components/common/ContextPanel.html)
