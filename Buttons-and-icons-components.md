@@ -10,7 +10,7 @@ myButton.onAction = function()
 	// Do something
 };
 ```
-Test it (link)
+[Test it](https://www.suiseipark.com/Demos/Applications/PeguyJS/Demos/Components/common/Button.html)
 
 ### ButtonsMenu
 
@@ -28,7 +28,7 @@ for (var i = 0; i < 5; i++)
 // Create buttons menu.
 var buttonsMenu = new ButtonsMenu(actionsList);
 ```
-Test it (link)
+[Test it](https://www.suiseipark.com/Demos/Applications/PeguyJS/Demos/Components/common/ButtonsMenu.html)
 
 ### IconsMenu
 
@@ -68,7 +68,7 @@ var iconsMenuParam = [
 
 var iconsMenu = IconsMenu(iconsMenuParam, 30); 
 ```
-Test it (link)
+[Test it](https://www.suiseipark.com/Demos/Applications/PeguyJS/Demos/Components/common/IconsMenu.html)
 
 ### IDIcon
 
@@ -81,7 +81,7 @@ var img = new Component('<img title="Avatar" src="' + imgUrl + '" />');
 var idIconWithNoImg = IDIcon(firstname, name, null); 
 var idIconWithImg = IDIcon(firstname, name, img); 
 ```
-Test it (link)
+[Test it](https://www.suiseipark.com/Demos/Applications/PeguyJS/Demos/Components/common/IDIcon.html)
 
 ### ToolsBar
 
@@ -121,7 +121,7 @@ var iconsParam = [
 
 var toolsBar = ToolsBar(iconsParam, 30); 
 ```
-Test it (link)
+[Test it](https://www.suiseipark.com/Demos/Applications/PeguyJS/Demos/Components/common/ToolsBar.html)
 
 ### EditCommandsBar
 
@@ -154,4 +154,4 @@ editCommandsBar.onSave = function($callback)
 	$callback(true);
 };
 ```
-Test it (link)
+[Test it](https://www.suiseipark.com/Demos/Applications/PeguyJS/Demos/Components/common/EditCommandsBar.html)
