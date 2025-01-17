@@ -16,7 +16,7 @@ colorPalette.onChange = function()
 // Select one color by value
 colorPalette.selectByValue('rgb(0, 255, 0)');
 ```
-Test it (link)
+[Test it](https://www.suiseipark.com/Demos/Applications/PeguyJS/Demos/Components/common/ColorPalette.html)
 
 ### ColorPicker
 
@@ -35,4 +35,4 @@ colorPicker.setRGB(53, 5, 228);
 colorPicker.setHSV(167, 84, 85);
 colorPicker.setHex('FBE048');
 ```
-Test it (link)
+[Test it](https://www.suiseipark.com/Demos/Applications/PeguyJS/Demos/Components/common/ColorPicker.html)
