@@ -9,7 +9,7 @@ var popup = new Popup(html);
 
 PEGUY.appendToScreen(confirmPopup);
 ```
-Test it (link)
+[Test it](https://www.suiseipark.com/Demos/Applications/PeguyJS/Demos/Components/common/Popup.html)
 
 ### InfoPopup
 
@@ -21,7 +21,7 @@ var infoPopup = new InfoPopup(html);
 
 PEGUY.appendToScreen(confirmPopup);
 ```
-Test it (link)
+[Test it](https://www.suiseipark.com/Demos/Applications/PeguyJS/Demos/Components/common/InfoPopup.html)
 
 ### ConfirmPopup
 
@@ -55,7 +55,7 @@ confirmPopup.onCancel = function()
 
 PEGUY.appendToScreen(confirmPopup);
 ```
-Test it (link)
+[Test it](https://www.suiseipark.com/Demos/Applications/PeguyJS/Demos/Components/common/ConfirmPopup.html)
 
 ### SavePopup
 
@@ -100,7 +100,7 @@ savePopup.onCancel = function()
 
 PEGUY.appendToScreen(savePopup);
 ```
-Test it (link)
+[Test it](https://www.suiseipark.com/Demos/Applications/PeguyJS/Demos/Components/common/SavePopup.html)
 
 ### ImagePopup
 
@@ -111,7 +111,7 @@ var imagePopup = new ImagePopup(url, 'My image');
 
 PEGUY.appendToScreen(imagePopup);
 ```
-Test it (link)
+[Test it](https://www.suiseipark.com/Demos/Applications/PeguyJS/Demos/Components/common/ImagePopup.html)
 
 ### SelectColorPopup
 
@@ -138,7 +138,7 @@ selectColorPopup.onCancel = function()
 
 PEGUY.appendToScreen(selectColorPopup);
 ```
-Test it (link)
+[Test it](https://www.suiseipark.com/Demos/Applications/PeguyJS/Demos/Components/common/SelectColorPopup.html)
 
 ### FreezeScreen
 
@@ -150,4 +150,4 @@ var freezeScreen = new FreezeScreen(html);
 
 PEGUY.appendToScreen(freezeScreen);
 ```
-Test it (link)
+[Test it](https://www.suiseipark.com/Demos/Applications/PeguyJS/Demos/Components/common/FreezeScreen.html)
