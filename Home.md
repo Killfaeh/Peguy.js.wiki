@@ -17,8 +17,7 @@
 [Signals & slots](https://github.com/Killfaeh/Peguy.js/wiki/Signals-&-Slots)
 
 [Development tools](https://github.com/Killfaeh/Peguy.js/wiki/Development-tools)
-
-**Create forms**
+<!-- **Create forms** -->
 
 ### Ready-to-use components
 
