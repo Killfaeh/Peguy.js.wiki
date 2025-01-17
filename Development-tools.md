@@ -9,6 +9,18 @@ This tool is available online [here](https://www.suiseipark.com/Demos/Applicatio
 
 ## [Index](https://www.suiseipark.com/Demos/Applications/PeguyJS/DevTools/index.html)
 
+<div align="center">
+<img src="https://github.com/user-attachments/assets/1cea900e-9ec7-4945-9d19-c9a94769546e">
+</div>
+
+### Generate a simple class
+
+### Generate a component
+
+### Generate a 2D object for 2D canvas
+
+### Generate an HTML page
+
 ## [Sandbox](https://www.suiseipark.com/Demos/Applications/PeguyJS/DevTools/sandbox.html)
 
 The sandbox is used to test some code.<br/>
