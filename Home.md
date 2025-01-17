@@ -4,10 +4,6 @@
 
 [Create an application with Péguy.js](https://github.com/Killfaeh/Peguy.js/wiki/Create-an-application-with-P%C3%A9guy.js)
 
-[Development tools](https://github.com/Killfaeh/Peguy.js/wiki/Development-tools)
-
-**Create forms**
-
 ## Coding with Péguy.js
 
 [Dynamic loading](https://github.com/Killfaeh/Peguy.js/wiki/Dynamic-loading)
@@ -19,6 +15,10 @@
 [Events system](https://github.com/Killfaeh/Peguy.js/wiki/Events-system)
 
 [Signals & slots](https://github.com/Killfaeh/Peguy.js/wiki/Signals-&-Slots)
+
+[Development tools](https://github.com/Killfaeh/Peguy.js/wiki/Development-tools)
+
+**Create forms**
 
 ### Ready-to-use components
 
