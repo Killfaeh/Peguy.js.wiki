@@ -24,4 +24,4 @@ dropFilesZone.onSelectFiles = function($filesList)
 	// Define what append when files are selected.
 };
 ```
-Test it (link)
+[Test it](https://www.suiseipark.com/Demos/Applications/PeguyJS/Demos/Components/common/DropFilesZone.html)
