@@ -15,11 +15,27 @@ This tool is available online [here](https://www.suiseipark.com/Demos/Applicatio
 
 ### Generate a simple class
 
+<div align="center">
+<img src="https://github.com/user-attachments/assets/96ac42ed-bc06-4738-81b7-c680cb6a524d">
+</div>
+
 ### Generate a component
+
+<div align="center">
+<img src="https://github.com/user-attachments/assets/767366e5-67c3-4a08-ae74-2c0c4fcaff02">
+</div>
 
 ### Generate a 2D object for 2D canvas
 
+<div align="center">
+<img src="https://github.com/user-attachments/assets/9ee1d300-5f41-4fa6-b7db-60fdd21e978c">
+</div>
+
 ### Generate an HTML page
+
+<div align="center">
+<img src="https://github.com/user-attachments/assets/8024cf42-2998-4983-93fa-d03c7cbe8f87">
+</div>
 
 ## [Sandbox](https://www.suiseipark.com/Demos/Applications/PeguyJS/DevTools/sandbox.html)
 
