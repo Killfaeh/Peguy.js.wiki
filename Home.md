@@ -4,6 +4,10 @@
 
 [Create an application with Péguy.js](https://github.com/Killfaeh/Peguy.js/wiki/Create-an-application-with-P%C3%A9guy.js)
 
+[Development tools](https://github.com/Killfaeh/Peguy.js/wiki/Development-tools)
+
+**Create forms**
+
 ## Coding with Péguy.js
 
 [Dynamic loading](https://github.com/Killfaeh/Peguy.js/wiki/Dynamic-loading)
@@ -51,11 +55,6 @@
 [ProgressBar](https://github.com/Killfaeh/Peguy.js/wiki/ProgressBar)
 
 [DropFilesZone](https://github.com/Killfaeh/Peguy.js/wiki/DropFilesZone)
-
-### ---
-* Create forms
-
-[Development tools](https://github.com/Killfaeh/Peguy.js/wiki/Development-tools)
 
 <!-- * Canvas 2D -->
 <!-- * Canvas 3D -->
