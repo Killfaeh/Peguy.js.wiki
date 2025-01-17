@@ -15,4 +15,4 @@ for (var i = 0; i < 6; i++)
 	tabIndex = i;
 }
 ```
-Test it (link)
+[Test it](https://www.suiseipark.com/Demos/Applications/PeguyJS/Demos/Components/common/TabManager.html)
