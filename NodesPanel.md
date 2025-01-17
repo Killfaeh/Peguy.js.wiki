@@ -29,4 +29,4 @@ var nodeOutput2 = new NodeOutput('output2', 'Output 2', 'number', 0);
 nodeItem.addOutput(nodeOutput2);
 
 ```
-Test it (link)
+[Test it](https://www.suiseipark.com/Demos/Applications/PeguyJS/Demos/Components/common/NodesPanel.html)
