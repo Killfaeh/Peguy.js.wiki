@@ -18,6 +18,9 @@ You can generate 4 types of code : a simple wrapper (also named class), a Péguy
 <img src="https://github.com/user-attachments/assets/1cea900e-9ec7-4945-9d19-c9a94769546e">
 </div>
 
+You can save your parameters by clicking on the button *Save settings* and saving the JSON data in a file.<br/>
+You can load saved parameters by dropping the JSON file on the interface.<br/>
+
 ### Generate a simple class
 
 <div align="center">
