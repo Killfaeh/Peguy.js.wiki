@@ -7,7 +7,12 @@ This tool is available online [here](https://www.suiseipark.com/Demos/Applicatio
 <img src="https://github.com/user-attachments/assets/d2589d95-7e3d-47c3-b0fd-02e597dc550e">
 </div>
 
-## [Index](https://www.suiseipark.com/Demos/Applications/PeguyJS/DevTools/index.html)
+## [Code generator](https://www.suiseipark.com/Demos/Applications/PeguyJS/DevTools/index.html)
+
+The code generator generate automatically the basic code for classes and components from the parameters you enter.<br/>
+This tool is available online [here](https://www.suiseipark.com/Demos/Applications/PeguyJS/DevTools/index.html).
+
+You can generate 4 types of code : a simple wrapper (also named class), a Péguy.js GUI component, a Péguy.js 2D object for 2D canvas and an HTML page.
 
 <div align="center">
 <img src="https://github.com/user-attachments/assets/1cea900e-9ec7-4945-9d19-c9a94769546e">
