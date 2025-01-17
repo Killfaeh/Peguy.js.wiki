@@ -7,4 +7,4 @@ PEGUY.appendToScreen(notificationsManager);
 var persistent = false; // If false, the message is hidden after several seconds, if true, the message stays
 notificationsManager.push('<p>Hello world !</p>', persistent);
 ```
-Test it (link)
+[Test it](https://www.suiseipark.com/Demos/Applications/PeguyJS/Demos/Components/common/NotificationsManager.html)
