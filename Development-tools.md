@@ -1,0 +1,1 @@
+[Quick Code](https://www.suiseipark.com/Demos/Applications/PeguyJS/DevTools/quickCode.html)
