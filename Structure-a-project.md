@@ -62,6 +62,7 @@ Framework initialization code with a view manager.
 			// The variable must be called “Loader”.
 			// The first parameter specifies the position of the styles folder. 
 			// The second parameter specifies the style to be loaded.
+			// Do not replace "var" with "let" or "const" here. Do whatever you want elsewhere.
 			var Loader = new Loader('path/to/', 'Default');
 
 			// Loading optional library modules.
